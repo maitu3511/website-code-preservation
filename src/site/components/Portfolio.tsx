@@ -22,6 +22,7 @@ export const Portfolio: React.FC<PortfolioProps> = ({ onSelectProjectForQuote })
     { id: 'brochure', label: 'Brochures' },
     { id: 'banners', label: 'Banners' },
     { id: 'social', label: 'Social Media Posts' },
+    { id: 'video', label: 'Videos' },
     { id: 'seo', label: 'SEO & Growth' },
     { id: 'marketing', label: 'PPC & Ad Campaigns' },
   ];
@@ -247,6 +248,17 @@ export const Portfolio: React.FC<PortfolioProps> = ({ onSelectProjectForQuote })
               <div className="relative aspect-video w-full overflow-hidden bg-slate-900">
                 {activeModalItem.videoUrl ? (
                   <div className="w-full h-full relative">
+                    {/\.(mp4|webm|mov)(\?|$)/i.test(activeModalItem.videoUrl) ? (
+                      <video
+                        src={activeModalItem.videoUrl}
+                        poster={activeModalItem.image}
+                        controls
+                        autoPlay
+                        loop
+                        playsInline
+                        className="w-full h-full object-contain bg-black"
+                      />
+                    ) : (
                     <iframe
                       src={activeModalItem.videoUrl}
                       title={activeModalItem.title}
@@ -254,6 +266,7 @@ export const Portfolio: React.FC<PortfolioProps> = ({ onSelectProjectForQuote })
                       allowFullScreen
                       className="w-full h-full border-0"
                     />
+                    )}
                   </div>
                 ) : (
                   <>
