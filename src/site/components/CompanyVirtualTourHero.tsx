@@ -28,7 +28,7 @@ interface Scene {
   image: string;
 }
 
-const SCENES: Scene[] = [
+export const SCENES: Scene[] = [
   {
     id: 'campus-gate',
     name: 'Main Campus Entrance Gate & Guard Post',
