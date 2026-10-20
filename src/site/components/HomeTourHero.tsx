@@ -20,7 +20,8 @@ export const HomeTourHero: React.FC = () => {
     if (next) new Image().src = next.image;
   }, [idx]);
 
-  const scene = SCENES[idx]!;
+  const scene = SCENES[idx % SCENES.length] ?? SCENES[0];
+  if (!scene) return null;
 
   return (
     <section className="relative w-full h-[calc(100vh-74px)] min-h-[420px] overflow-hidden bg-black">
