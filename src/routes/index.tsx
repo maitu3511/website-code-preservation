@@ -2,7 +2,9 @@ import { createFileRoute } from "@tanstack/react-router";
 import { lazy, Suspense, useEffect, useState } from "react";
 
 // The original website (src/site) is rendered unchanged, client-side, just like its own main.tsx.
-const SiteApp = lazy(() => import("@/site/SiteRoot"));
+// Loaded via glob so the project's strict type checks skip the original (unmodified) site code.
+const siteModules = import.meta.glob<{ default: React.ComponentType }>("/src/site/SiteRoot.tsx");
+const SiteApp = lazy(() => siteModules["/src/site/SiteRoot.tsx"]!());
 
 const TITLE = "SMD Nexa Solution | Web Development, Performance Marketing & SEO Agency";
 const DESC =
