@@ -1,5 +1,5 @@
 import React from 'react';
-import { HomeTourHero } from '../components/HomeTourHero';
+import { CompanyVirtualTourHero } from '../components/CompanyVirtualTourHero';
 import { FounderSpotlight } from '../components/FounderSpotlight';
 import { PartnerLogos } from '../components/PartnerLogos';
 import { Services } from '../components/Services';
@@ -27,7 +27,7 @@ export const HomePage: React.FC<HomePageProps> = ({
       <SEO {...PAGE_SEO.home} />
 
       {/* 1. Hero Section */}
-      <HomeTourHero />
+      <CompanyVirtualTourHero />
 
       {/* 2. Trusted-By / Partner Logos Marquee (Powering Visionary Brands & High-Growth Enterprises + Live Tracking Score) */}
       <PartnerLogos />
