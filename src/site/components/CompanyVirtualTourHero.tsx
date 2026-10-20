@@ -273,7 +273,7 @@ export const CompanyVirtualTourHero: React.FC = () => {
               ) : (
                 <>
                   <Play className="w-3 h-3 text-emerald-400" />
-                  <span className="text-[11px]">Slow Auto-Tour</span>
+                  <span className="text-[11px]">Auto Tour</span>
                 </>
               )}
             </button>
