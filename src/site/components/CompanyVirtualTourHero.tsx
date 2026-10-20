@@ -148,7 +148,7 @@ export const CompanyVirtualTourHero: React.FC = () => {
   const [activeAutoIndex, setActiveAutoIndex] = useState(0);
   const [isAutoTouring, setIsAutoTouring] = useState(false);
 
-  // Substantially longer height (1200vh) so scrolling is slow, gradual and immersive
+  // Substantially longer height (3200vh) so scrolling is slow, gradual and immersive
   const { scrollYProgress } = useScroll({
     target: containerRef,
     offset: ['start start', 'end end'],
@@ -156,8 +156,8 @@ export const CompanyVirtualTourHero: React.FC = () => {
 
   // Silky-smooth spring damper with low stiffness for slow, cinema-grade transitions
   const smoothProgress = useSpring(scrollYProgress, {
-    stiffness: 45,
-    damping: 24,
+    stiffness: 30,
+    damping: 30,
     restDelta: 0.0005,
   });
 
@@ -215,7 +215,7 @@ export const CompanyVirtualTourHero: React.FC = () => {
   return (
     <div
       ref={containerRef}
-      className="relative h-[1200vh] bg-black"
+      className="relative h-[3200vh] bg-black"
     >
       {/* Sticky Fullscreen Viewport: 100% pure unobstructed view of SMD Nexa Solution */}
       <div className="sticky top-0 h-screen w-full overflow-hidden select-none bg-black">
