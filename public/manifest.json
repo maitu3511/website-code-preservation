@@ -1,0 +1,17 @@
+{
+  "name": "SMD Nexa Solution",
+  "short_name": "SMD Nexa",
+  "description": "Modern digital marketing and web solutions agency offering web design & development, SEO, digital marketing, branding, and high-velocity business growth.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0A0A",
+  "theme_color": "#1E5FFF",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

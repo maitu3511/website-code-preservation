@@ -1,0 +1,6 @@
+{
+  "name": "SMD Nexa Solution",
+  "description": "Modern digital marketing and web solutions agency offering web design & development, SEO, digital marketing, branding, and high-velocity business growth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

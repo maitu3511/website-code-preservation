@@ -1,0 +1,49 @@
+<svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="nexaGrad" x1="10" y1="90" x2="90" y2="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#0A0E3F" />
+      <stop offset="35%" stopColor="#1E5FFF" />
+      <stop offset="70%" stopColor="#8B2FE8" />
+      <stop offset="100%" stopColor="#E732C4" />
+    </linearGradient>
+    <linearGradient id="electricGlow" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#00F0FF" />
+      <stop offset="50%" stopColor="#1E5FFF" />
+      <stop offset="100%" stopColor="#8B2FE8" />
+    </linearGradient>
+    <linearGradient id="rocketBody" x1="40" y1="60" x2="70" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#F8FAFC" />
+      <stop offset="50%" stopColor="#E2E8F0" />
+      <stop offset="100%" stopColor="#FFFFFF" />
+    </linearGradient>
+    <linearGradient id="rocketFin" x1="20" y1="80" x2="60" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#8B2FE8" />
+      <stop offset="100%" stopColor="#E732C4" />
+    </linearGradient>
+    <linearGradient id="thrustFlame" x1="35" y1="65" x2="15" y2="85" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#FF7A00" />
+      <stop offset="40%" stopColor="#FF007A" />
+      <stop offset="100%" stopColor="#8B2FE8" stopOpacity="0" />
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="52" r="38" fill="#0A0E3F" stroke="url(#electricGlow)" stroke-width="2" stroke-dasharray="3 3" />
+  <ellipse cx="50" cy="52" rx="38" ry="17" stroke="#1E5FFF" stroke-width="1.2" stroke-opacity="0.6" />
+  <ellipse cx="50" cy="52" rx="17" ry="38" stroke="#8B2FE8" stroke-width="1.2" stroke-opacity="0.6" />
+  <path d="M 22 68 L 32 68 L 40 60" stroke="#00F0FF" stroke-width="1.5" stroke-linecap="round" opacity="0.8" />
+  <circle cx="22" cy="68" r="2.2" fill="#00F0FF" />
+  <path d="M 76 40 L 68 40 L 62 48 L 74 60" stroke="#00F0FF" stroke-width="1.2" stroke-linecap="round" opacity="0.8" />
+  <circle cx="76" cy="40" r="2.2" fill="#00F0FF" />
+  <circle cx="74" cy="60" r="2.2" fill="#E732C4" />
+  <path d="M 16 74 C 18 36, 68 18, 88 32 C 96 38, 92 58, 62 76" stroke="url(#nexaGrad)" stroke-width="2.5" stroke-linecap="round" />
+  <circle cx="88" cy="32" r="3.2" fill="#E732C4" />
+  <path d="M 40 62 Q 33 70 20 85 Q 32 76 45 66 Z" fill="url(#thrustFlame)" />
+  <circle cx="20" cy="85" r="3" fill="#FF7A00" />
+  <g transform="translate(1, -2)">
+    <path d="M 42 63 L 34 68 L 40 57 Z" fill="url(#rocketFin)" />
+    <path d="M 52 53 L 63 59 L 57 47 Z" fill="url(#rocketFin)" />
+    <path d="M 39 63 C 44 54, 52 44, 67 31 C 60 48, 51 57, 42 63 Z" fill="url(#rocketBody)" stroke="#0A0E3F" stroke-width="0.8" />
+    <path d="M 60 37 C 63 34, 66 32, 67 31 C 66 33, 64 36, 61 40 Z" fill="url(#rocketFin)" />
+    <circle cx="56" cy="42" r="3.2" fill="#0A0E3F" stroke="#00F0FF" stroke-width="1" />
+    <circle cx="57" cy="41" r="1" fill="#FFFFFF" />
+  </g>
+</svg>

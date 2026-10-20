@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <!-- ============================================================== -->
+  <!-- 1. CORE NAVIGATIONAL PAGES -->
+  <!-- ============================================================== -->
+
+  <!-- Home Page -->
+  <url>
+    <loc>https://smdnexasolution.com/</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+      <image:title>SMD Nexa Solution Web Development and Digital Growth Agency</image:title>
+    </image:image>
+  </url>
+
+  <!-- Services Master Catalog -->
+  <url>
+    <loc>https://smdnexasolution.com/services</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+      <image:title>Strategic Digital Services and Technical Architecture</image:title>
+    </image:image>
+  </url>
+
+  <!-- About Us -->
+  <url>
+    <loc>https://smdnexasolution.com/about</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+      <image:title>About SMD Nexa Solution Leadership and Engineering Values</image:title>
+    </image:image>
+  </url>
+
+  <!-- Pricing & Transparent Rate Cards -->
+  <url>
+    <loc>https://smdnexasolution.com/pricing</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+      <image:title>Transparent Pricing and Milestone Deliverables</image:title>
+    </image:image>
+  </url>
+
+  <!-- Portfolio & Case Studies -->
+  <url>
+    <loc>https://smdnexasolution.com/portfolio</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+      <image:title>Client Outcomes, Live Production Works and Growth Results</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog & Insights Hub -->
+  <url>
+    <loc>https://smdnexasolution.com/blog</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.88</priority>
+  </url>
+
+  <!-- Knowledge & AI Education Hub -->
+  <url>
+    <loc>https://smdnexasolution.com/education</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Areas We Serve (Global & Regional Corridors) -->
+  <url>
+    <loc>https://smdnexasolution.com/areas-we-serve</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+
+  <!-- Contact Us & Growth Consultation -->
+  <url>
+    <loc>https://smdnexasolution.com/contact</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+
+  <!-- Careers & Hiring -->
+  <url>
+    <loc>https://smdnexasolution.com/career</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <!-- HTML Sitemap Directory -->
+  <url>
+    <loc>https://smdnexasolution.com/sitemap</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Privacy Policy -->
+  <url>
+    <loc>https://smdnexasolution.com/privacy</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.50</priority>
+  </url>
+
+  <!-- Terms & Conditions -->
+  <url>
+    <loc>https://smdnexasolution.com/terms</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.50</priority>
+  </url>
+
+  <!-- ============================================================== -->
+  <!-- 2. DEDICATED TECHNICAL SERVICES (DEEP INDEXING) -->
+  <!-- ============================================================== -->
+
+  <url>
+    <loc>https://smdnexasolution.com/services#service-web-development</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://smdnexasolution.com/services#service-mobile-app-development</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://smdnexasolution.com/services#service-ai-automation</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://smdnexasolution.com/services#service-ui-ux-design</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://smdnexasolution.com/services#service-paid-advertising</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://smdnexasolution.com/services#service-seo-services</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://smdnexasolution.com/services#service-ecommerce-solutions</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://smdnexasolution.com/services#service-cloud-infrastructure</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://smdnexasolution.com/services#service-custom-software</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://smdnexasolution.com/services#service-brand-identity</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://smdnexasolution.com/services#service-social-media</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://smdnexasolution.com/services#service-content-copywriting</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://smdnexasolution.com/services#service-conversion-optimization</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://smdnexasolution.com/services#service-cybersecurity</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://smdnexasolution.com/services#service-maintenance-support</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://smdnexasolution.com/services#service-consulting-strategy</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <!-- ============================================================== -->
+  <!-- 3. RESEARCH PUBLICATIONS & BLOG ARTICLES -->
+  <!-- ============================================================== -->
+
+  <url>
+    <loc>https://smdnexasolution.com/blog#blog-nextjs-15-enterprise-architecture</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.82</priority>
+  </url>
+
+  <url>
+    <loc>https://smdnexasolution.com/blog#blog-ai-agent-automation-2026</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.82</priority>
+  </url>
+
+  <url>
+    <loc>https://smdnexasolution.com/blog#blog-meta-google-ads-roas-playbook</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.82</priority>
+  </url>
+
+  <url>
+    <loc>https://smdnexasolution.com/blog#blog-generative-engine-optimization-aeo</loc>
+    <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.82</priority>
+  </url>
+
+</urlset>
