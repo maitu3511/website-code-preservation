@@ -295,26 +295,32 @@ const SceneLayer: React.FC<SceneLayerProps> = ({
     }
   }, [index, currentSceneIndex]);
 
-  // Compute gradual opacity curve
-  const opacity = useTransform(smoothProgress, (p: number) => {
-    if (isFirst && p <= center) return 1;
-    if (isLast && p >= center) return 1;
+  // Walk-in timeline: each scene owns one equal slice of the scroll.
+  // 0%–75% of its slice: slow steady walk forward (scale 1.0 -> 1.25), fully visible.
+  // 75%–100%: we "step through" into the next room — scale pushes to 1.6 while fading out,
+  // and the next room fades in from 1.0 underneath.
+  const total = SCENES.length;
+  const segStart = index / total;
+  const seg = 1 / total;
+  const HOLD = 0.75;
 
-    if (p < inStart || p > inEnd) return 0;
-    if (p < center) {
-      const range = center - inStart;
-      return range > 0 ? (p - inStart) / range : 1;
-    } else {
-      const range = inEnd - center;
-      return range > 0 ? 1 - (p - center) / range : 1;
-    }
+  const opacity = useTransform(smoothProgress, (p: number) => {
+    const t = (p - segStart) / seg; // 0..1 within this scene
+    if (isLast && t >= 0) return 1;
+    if (t >= 0 && t <= HOLD) return 1;
+    if (t > HOLD && t <= 1) return 1 - (t - HOLD) / (1 - HOLD);
+    // Fade in during the previous scene's step-through window
+    if (!isFirst && t < 0 && t >= HOLD - 1) return (t - (HOLD - 1)) / (1 - HOLD);
+    if (isFirst && t < 0) return 1;
+    return 0;
   });
 
-  // Slow, cinematic forward camera glide (scale 1.0 -> 1.10)
   const scale = useTransform(smoothProgress, (p: number) => {
-    if (p < inStart || p > inEnd) return 1.0;
-    const progressWithin = (p - inStart) / (inEnd - inStart);
-    return 1.0 + progressWithin * 0.35;
+    const t = (p - segStart) / seg;
+    if (t <= 0) return 1.0;
+    if (t <= HOLD) return 1.0 + (t / HOLD) * 0.25;
+    if (t <= 1) return 1.25 + ((t - HOLD) / (1 - HOLD)) * 0.35;
+    return 1.6;
   });
 
   return (
