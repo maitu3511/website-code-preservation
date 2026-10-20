@@ -6,19 +6,13 @@ import { ChevronDown, MapPin, Play, Pause, ChevronLeft, ChevronRight } from 'luc
 import smdGateImg from '../assets/images/smd_campus_main_gate_1791183648283.jpg';
 import smdDoorsImg from '../assets/images/smd_entrance_glass_doors_1791183661127.jpg';
 import smdLobbyImg from '../assets/images/smd_reception_lobby_1791183684479.jpg';
-import smdReceptionWallImg from '../assets/images/smd_reception_wall_1791184008257.jpg';
-import smdCorridorImg from '../assets/images/smd_office_corridor_1791183698693.jpg';
 import smdHrCabinImg from '../assets/images/smd_hr_cabin_1791184021316.jpg';
 import smdDevBayImg from '../assets/images/smd_engineering_workstations_1791183711392.jpg';
-import smdBoardroomImg from '../assets/images/smd_boardroom_1791184039750.jpg';
 import smdNexaBrewImg from '../assets/images/smd_nexa_brew_1791184052714.jpg';
 import smdCollabZoneImg from '../assets/images/smd_collab_zone_1791184069321.jpg';
 import smdFounderSuiteImg from '../assets/images/smd_founder_suite_1791184087946.jpg';
 import smdTerraceCafeImg from '../assets/images/smd_terrace_cafe_1791184103264.jpg';
-import smdMandirImg from '../assets/images/smd_spiritual_mandir_1791184119370.jpg';
 import smdServerVaultImg from '../assets/images/smd_server_vault_1791184132528.jpg';
-import smdVrRoboticsImg from '../assets/images/smd_vr_robotics_lab_1791184149744.jpg';
-import smdAiHubImg from '../assets/images/smd_ai_command_hub_1791183722732.jpg';
 
 interface Scene {
   id: string;
@@ -51,95 +45,53 @@ export const SCENES: Scene[] = [
     image: smdLobbyImg,
   },
   {
-    id: 'reception-wall',
-    name: 'Italian Marble Desk & 3D Glowing Logo Wall',
-    shortLabel: '4. Logo Wall',
-    location: 'Reception Concierge • Welcome Desk',
-    image: smdReceptionWallImg,
-  },
-  {
-    id: 'tech-corridor',
-    name: 'Executive Tech Corridor & Glass Cabins',
-    shortLabel: '5. Office Corridor',
-    location: 'Floor 1 • Corporate Wing',
-    image: smdCorridorImg,
-  },
-  {
     id: 'hr-suite',
     name: 'HR & People Operations Glass Cabin',
-    shortLabel: '6. HR Suite',
+    shortLabel: '4. HR Suite',
     location: 'Executive Wing • Private Office',
     image: smdHrCabinImg,
   },
   {
     id: 'engineering-bay',
     name: 'Open Software Engineering Bay & Workstations',
-    shortLabel: '7. Dev Bay',
+    shortLabel: '5. Dev Bay',
     location: 'Tech Floor • Developer Pods',
     image: smdDevBayImg,
   },
   {
-    id: 'boardroom',
-    name: 'Client Presentation Boardroom Suite',
-    shortLabel: '8. Boardroom',
-    location: 'Conference Floor • Boardroom',
-    image: smdBoardroomImg,
-  },
-  {
-    id: 'nexa-brew',
-    name: 'Nexa Brew Cafeteria & Skyline Dining Lounge',
-    shortLabel: '9. Nexa Brew',
-    location: 'Upper Mezzanine • Cafeteria',
-    image: smdNexaBrewImg,
-  },
-  {
     id: 'collab-zone',
     name: 'Innovation Collaboration Zone & Lounge',
-    shortLabel: '10. Collab Zone',
+    shortLabel: '6. Collab Zone',
     location: 'Agile Wing • Design Thinking Pod',
     image: smdCollabZoneImg,
   },
   {
+    id: 'nexa-brew',
+    name: 'Nexa Brew Cafeteria & Skyline Dining Lounge',
+    shortLabel: '7. Nexa Brew',
+    location: 'Upper Mezzanine • Cafeteria',
+    image: smdNexaBrewImg,
+  },
+  {
     id: 'founder-suite',
     name: 'Founder & Managing Director Penthouse Suite',
-    shortLabel: '11. Founder Suite',
+    shortLabel: '8. Founder Suite',
     location: 'Executive Penthouse • Founder Suite',
     image: smdFounderSuiteImg,
   },
   {
     id: 'terrace-cafe',
     name: 'Terrace Café & Rooftop Collaboration Deck',
-    shortLabel: '12. Terrace Café',
+    shortLabel: '9. Terrace Café',
     location: 'Rooftop Deck • Skyline Garden',
     image: smdTerraceCafeImg,
   },
   {
-    id: 'mandir',
-    name: 'SMD Spiritual Center & Sacred Mandir',
-    shortLabel: '13. Mandir',
-    location: 'Spiritual Center • Private Sanctuary',
-    image: smdMandirImg,
-  },
-  {
     id: 'server-vault',
     name: 'AI Data Center & Server Vault',
-    shortLabel: '14. Server Vault',
+    shortLabel: '10. Server Vault',
     location: 'Core Tech Vault • Data Center',
     image: smdServerVaultImg,
-  },
-  {
-    id: 'vr-robotics',
-    name: 'Metaverse VR, Robotics & Media Lab',
-    shortLabel: '15. VR & Robotics',
-    location: 'R&D Innovation Lab • Robotics Hub',
-    image: smdVrRoboticsImg,
-  },
-  {
-    id: 'ai-command-hub',
-    name: 'Central AI Command Center & Deep Tech Core',
-    shortLabel: '16. AI Command Hub',
-    location: 'Central AI Operations • Command Core',
-    image: smdAiHubImg,
   },
 ];
 
