@@ -57,7 +57,7 @@ interface DataContextType {
 
 const STORAGE_KEYS = {
   SERVICES: 'smd_nexa_services_v2',
-  PORTFOLIO: 'smd_nexa_portfolio_v3',
+  PORTFOLIO: 'smd_nexa_portfolio_v4',
   JOBS: 'smd_nexa_jobs_v2',
   TEAM: 'smd_nexa_team_v2',
   FOUNDER: 'smd_nexa_founder_v2',
