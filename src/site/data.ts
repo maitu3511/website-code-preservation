@@ -1,6 +1,29 @@
 import { ServiceItem, PortfolioItem, TestimonialItem, FaqItem, StatItem, ProcessStep, PricingPlan, PricingAddon, JobOpening, TeamMember, FounderInfo, CoFounderInfo } from './types';
 import { SERVICE_RATE_CARD } from './data/rateCardData';
 import founderMaitriImg from './assets/images/founder_maitri_mehta_1788583226115.jpg';
+import socialImg_ganesh from './assets/portfolio/social-ganesh.jpg';
+import socialImg_diwali from './assets/portfolio/social-diwali.jpg';
+import socialImg_holi from './assets/portfolio/social-holi.jpg';
+import socialImg_navratri from './assets/portfolio/social-navratri.jpg';
+import socialImg_dussehra from './assets/portfolio/social-dussehra.jpg';
+import socialImg_janmashtami from './assets/portfolio/social-janmashtami.jpg';
+import socialImg_rakhi from './assets/portfolio/social-rakhi.jpg';
+import socialImg_eid from './assets/portfolio/social-eid.jpg';
+import socialImg_christmas from './assets/portfolio/social-christmas.jpg';
+import socialImg_newyear from './assets/portfolio/social-newyear.jpg';
+import socialImg_independence from './assets/portfolio/social-independence.jpg';
+import socialImg_bridal_offer from './assets/portfolio/social-bridal-offer.jpg';
+import socialImg_interior_promo from './assets/portfolio/social-interior-promo.jpg';
+import socialImg_astro_offer from './assets/portfolio/social-astro-offer.jpg';
+import socialImg_packaging from './assets/portfolio/social-packaging.jpg';
+import socialImg_digital_marketing from './assets/portfolio/social-digital-marketing.jpg';
+import socialImg_website_offer from './assets/portfolio/social-website-offer.jpg';
+import socialImg_restaurant from './assets/portfolio/social-restaurant.jpg';
+import socialImg_realestate from './assets/portfolio/social-realestate.jpg';
+import socialImg_gym from './assets/portfolio/social-gym.jpg';
+import videoDiwali from './assets/portfolio/videos/video-diwali.mp4.asset.json';
+import videoHoli from './assets/portfolio/videos/video-holi.mp4.asset.json';
+
 
 export { SERVICE_RATE_CARD };
 
@@ -519,7 +542,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     client: 'Make Up Therapy By Madhu (Founder: Madhu Priya)',
     category: 'web',
     categoryLabel: 'Live Client Website',
-    image: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=1200&auto=format&fit=crop',
+    image: '/__l5e/assets-v1/dd844699-e221-427b-8c4e-65154d46464d/site-makeuptherapy.jpg',
     liveUrl: 'https://www.makeuptherapy.in',
     tags: ['Next.js', 'Bridal Booking UI', 'Glamour Aesthetics', 'WhatsApp CRM', 'SEO Optimized'],
     results: '+240% Inbound Bridal Bookings • 99/100 Mobile Speed',
@@ -531,7 +554,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     client: 'Astro With Hrishi',
     category: 'web',
     categoryLabel: 'Live Client Website',
-    image: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=1200&auto=format&fit=crop',
+    image: '/__l5e/assets-v1/aefcb544-7999-4b89-a9bc-4fdbd041b757/site-shopatastrowithhrishi.jpg',
     liveUrl: 'https://www.shopatastrowithhrishi.com',
     tags: ['E-Commerce', 'Vedic Astrology', 'Razorpay & Stripe', 'Kundali Consultations', 'Fast Checkout'],
     results: '+340% Consultation Bookings • Global NRI Inquiries',
@@ -543,7 +566,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     client: 'Super India Interior (Founder: Babar Saifi)',
     category: 'web',
     categoryLabel: 'Live Client Website',
-    image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=1200&auto=format&fit=crop',
+    image: '/__l5e/assets-v1/b8138ac3-7b22-4547-909b-a88b9ddbf175/site-superindiainterior.jpg',
     liveUrl: 'https://www.superindiainterior.com',
     tags: ['Luxury Architecture', '3D Project Galleries', 'Turnkey Estimator', 'High-Res CDN', 'Lead Gen'],
     results: '18+ Commercial Contracts Closed • 4.9★ Client Rating',
@@ -555,7 +578,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     client: 'ABFI Interior (Founder: Usman Ali)',
     category: 'web',
     categoryLabel: 'Live Client Website',
-    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop',
+    image: '/__l5e/assets-v1/64c8d801-5cf4-4b47-8387-2c0e6459fdb2/site-abfiinterior.jpg',
     liveUrl: 'https://www.abfiinterior.com',
     tags: ['Corporate Interior', 'Executive Architecture', 'Sub-second Load', 'B2B RFQ Engine'],
     results: '+280% High-Ticket Lead Flow • 1.2s Page Load',
@@ -567,7 +590,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     client: 'Premium Pack Co (Founder: Mayank Arora)',
     category: 'web',
     categoryLabel: 'Live Client Website',
-    image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=1200&auto=format&fit=crop',
+    image: '/__l5e/assets-v1/bf939ff9-cc03-4688-ab4c-e6b9217dbfc5/site-premiumpackco.jpg',
     liveUrl: 'https://www.premiumpackco.com',
     tags: ['B2B Product Catalog', 'Instant Quote Calculator', 'Industrial Packaging', 'Bulk Inquiry RFQ'],
     results: '4.6x B2B Inquiries • Pan-India Factory RFQs',
@@ -579,7 +602,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     client: 'DigiBasera (Founder: Firasat Ali)',
     category: 'web',
     categoryLabel: 'Live Client Website',
-    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop',
+    image: '/__l5e/assets-v1/4a6ec3ab-9c14-40e3-8225-0c292923f72e/site-digibasera.jpg',
     liveUrl: 'https://www.digibasera.com',
     tags: ['React Architecture', 'Modern UI/UX', 'Cloud Infrastructure', 'SEO Framework', 'Fluid Animation'],
     results: '+410% Organic Reach • 100% Client Satisfaction',
@@ -811,107 +834,252 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     description: 'Cohesive programmatic display ad banner suite crafted in standard IAB responsive sizes for high-CTR retargeting campaigns across high-net-worth finance portals.'
   },
 
-  // =========================================================================
-  // 6. SOCIAL MEDIA POSTS (8-9 Posts - Festival & Business Promotion)
-  // =========================================================================
+  // 6. SOCIAL MEDIA POSTS & VIDEOS
+  {
+    id: 'social-ganesh',
+    title: "Ganesh Chaturthi Festival Greeting",
+    client: "Festival Wishing",
+    category: 'social',
+    categoryLabel: 'Festival Wishing Post',
+    image: socialImg_ganesh,
+    tags: ["Festival Post", 'Instagram & Facebook', 'Custom Design'],
+    results: 'High Engagement • Strong Brand Recall',
+    description: "Ganesh Chaturthi Festival Greeting designed by SMD Nexa Solution for social media."
+  },
   {
     id: 'social-diwali',
-    title: 'Diwali Festival of Lights - Royal Festive Offer Campaign',
-    client: 'SMD Nexa Festive Growth Series',
+    title: "Diwali Festival of Lights Greeting",
+    client: "Festival Wishing",
     category: 'social',
-    categoryLabel: 'Festival & Promotional Post',
-    image: 'https://images.unsplash.com/photo-1513151233558-d860c5398176?q=80&w=1000&auto=format&fit=crop',
-    tags: ['Festival Post', 'Diwali Gold Aesthetics', 'Special Discount Promo', 'Instagram & FB'],
-    results: '12.8% Organic Engagement • 850+ Direct Shares',
-    description: 'Luminous Shubh Deepavali celebration graphic featuring traditional golden diya motifs, modern luxury typography, and seasonal festive website package discounts.'
+    categoryLabel: 'Festival Wishing Post',
+    image: socialImg_diwali,
+    tags: ["Festival Post", 'Instagram & Facebook', 'Custom Design'],
+    results: 'High Engagement • Strong Brand Recall',
+    description: "Diwali Festival of Lights Greeting designed by SMD Nexa Solution for social media."
   },
   {
     id: 'social-holi',
-    title: 'Holi Festival of Colors - Radiant Brand Celebration Post',
-    client: 'Seasonal Client Network',
+    title: "Holi Festival of Colours Greeting",
+    client: "Festival Wishing",
     category: 'social',
-    categoryLabel: 'Festival & Promotional Post',
-    image: 'https://images.unsplash.com/photo-1551972251-12070d63502a?q=80&w=1000&auto=format&fit=crop',
-    tags: ['Holi Festival', 'Organic Color Splash', 'Vibrant Greetings', 'Community Engagement'],
-    results: 'High Viral Reach Across Social Handles',
-    description: 'Vibrant festival greeting creative combining celebratory organic pigment aesthetics with warm corporate well-wishes and brand resonance.'
+    categoryLabel: 'Festival Wishing Post',
+    image: socialImg_holi,
+    tags: ["Festival Post", 'Instagram & Facebook', 'Custom Design'],
+    results: 'High Engagement • Strong Brand Recall',
+    description: "Holi Festival of Colours Greeting designed by SMD Nexa Solution for social media."
+  },
+  {
+    id: 'social-navratri',
+    title: "Navratri Garba Festival Greeting",
+    client: "Festival Wishing",
+    category: 'social',
+    categoryLabel: 'Festival Wishing Post',
+    image: socialImg_navratri,
+    tags: ["Festival Post", 'Instagram & Facebook', 'Custom Design'],
+    results: 'High Engagement • Strong Brand Recall',
+    description: "Navratri Garba Festival Greeting designed by SMD Nexa Solution for social media."
+  },
+  {
+    id: 'social-dussehra',
+    title: "Dussehra Victory Celebration Greeting",
+    client: "Festival Wishing",
+    category: 'social',
+    categoryLabel: 'Festival Wishing Post',
+    image: socialImg_dussehra,
+    tags: ["Festival Post", 'Instagram & Facebook', 'Custom Design'],
+    results: 'High Engagement • Strong Brand Recall',
+    description: "Dussehra Victory Celebration Greeting designed by SMD Nexa Solution for social media."
+  },
+  {
+    id: 'social-janmashtami',
+    title: "Janmashtami Divine Blessings Greeting",
+    client: "Festival Wishing",
+    category: 'social',
+    categoryLabel: 'Festival Wishing Post',
+    image: socialImg_janmashtami,
+    tags: ["Festival Post", 'Instagram & Facebook', 'Custom Design'],
+    results: 'High Engagement • Strong Brand Recall',
+    description: "Janmashtami Divine Blessings Greeting designed by SMD Nexa Solution for social media."
+  },
+  {
+    id: 'social-rakhi',
+    title: "Raksha Bandhan Greeting",
+    client: "Festival Wishing",
+    category: 'social',
+    categoryLabel: 'Festival Wishing Post',
+    image: socialImg_rakhi,
+    tags: ["Festival Post", 'Instagram & Facebook', 'Custom Design'],
+    results: 'High Engagement • Strong Brand Recall',
+    description: "Raksha Bandhan Greeting designed by SMD Nexa Solution for social media."
+  },
+  {
+    id: 'social-eid',
+    title: "Eid Mubarak Greeting",
+    client: "Festival Wishing",
+    category: 'social',
+    categoryLabel: 'Festival Wishing Post',
+    image: socialImg_eid,
+    tags: ["Festival Post", 'Instagram & Facebook', 'Custom Design'],
+    results: 'High Engagement • Strong Brand Recall',
+    description: "Eid Mubarak Greeting designed by SMD Nexa Solution for social media."
+  },
+  {
+    id: 'social-christmas',
+    title: "Merry Christmas Greeting",
+    client: "Festival Wishing",
+    category: 'social',
+    categoryLabel: 'Festival Wishing Post',
+    image: socialImg_christmas,
+    tags: ["Festival Post", 'Instagram & Facebook', 'Custom Design'],
+    results: 'High Engagement • Strong Brand Recall',
+    description: "Merry Christmas Greeting designed by SMD Nexa Solution for social media."
   },
   {
     id: 'social-newyear',
-    title: 'New Year Mega Scale - Q1 Business Growth Announcement',
-    client: 'SMD Nexa Solution Annual Kickoff',
+    title: "Happy New Year 2027 Corporate Greeting",
+    client: "Festival Wishing",
     category: 'social',
-    categoryLabel: 'Festival & Promotional Post',
-    image: 'https://images.unsplash.com/photo-1467810563316-b5476525c0f9?q=80&w=1000&auto=format&fit=crop',
-    tags: ['Business Promotion', 'New Year Launch', 'Urgency Call-To-Action', 'B2B Funnel'],
-    results: '38 Qualified Retainer Inquiries in 72 Hours',
-    description: 'High-urgency Q1 business scaling post announcing limited onboarding slots for custom full-stack web development and rank-1 SEO retainer packages.'
+    categoryLabel: 'Festival Wishing Post',
+    image: socialImg_newyear,
+    tags: ["Festival Post", 'Instagram & Facebook', 'Custom Design'],
+    results: 'High Engagement • Strong Brand Recall',
+    description: "Happy New Year 2027 Corporate Greeting designed by SMD Nexa Solution for social media."
   },
   {
-    id: 'social-bridalmasterclass',
-    title: 'Make Up Therapy - Bridal Masterclass Workshop Promotion',
-    client: 'Make Up Therapy By Madhu',
+    id: 'social-independence',
+    title: "Independence Day Digital India Greeting",
+    client: "Festival Wishing",
     category: 'social',
-    categoryLabel: 'Festival & Promotional Post',
-    image: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=1000&auto=format&fit=crop',
-    tags: ['Workshop Promotion', 'Bridal Masterclass', 'Urgency Badge', 'Direct Registration'],
-    results: 'Batch 100% Sold Out in 4 Days • 240+ DMs',
-    description: 'Glamorous masterclass announcement creative detailing syllabus highlights, live bridal demonstration dates, and instant WhatsApp seat registration.'
+    categoryLabel: 'Festival Wishing Post',
+    image: socialImg_independence,
+    tags: ["Festival Post", 'Instagram & Facebook', 'Custom Design'],
+    results: 'High Engagement • Strong Brand Recall',
+    description: "Independence Day Digital India Greeting designed by SMD Nexa Solution for social media."
   },
   {
-    id: 'social-taxalert',
-    title: 'Tax Filing Deadline - Critical Fiscal Compliance Alert',
-    client: 'Pankaj Patel Tax Consultant',
+    id: 'social-bridal-offer',
+    title: "Bridal Bookings Open Promotion",
+    client: "Make Up Therapy By Madhu",
     category: 'social',
-    categoryLabel: 'Festival & Promotional Post',
-    image: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=1000&auto=format&fit=crop',
-    tags: ['Tax Alert', 'Financial Carousel', 'Statutory Compliance', 'Consultation CTA'],
-    results: '+310% Tax Advisory Booking Spike',
-    description: 'Authoritative financial advisory post breaking down income tax and GST compliance timelines, deduction checklists, and penalty prevention steps.'
+    categoryLabel: 'Business Promotion Post',
+    image: socialImg_bridal_offer,
+    tags: ["Business Promotion", 'Instagram & Facebook', 'Custom Design'],
+    results: 'More Enquiries • Higher Reach',
+    description: "Bridal Bookings Open Promotion designed by SMD Nexa Solution for social media."
   },
   {
-    id: 'social-eidmubarak',
-    title: 'Eid Mubarak - Architectural Heritage & Unity Celebration',
-    client: 'ABFI Interior & Super India Interior',
+    id: 'social-interior-promo',
+    title: "Dream Interiors Turnkey Delivery Promotion",
+    client: "Super India Interior",
     category: 'social',
-    categoryLabel: 'Festival & Promotional Post',
-    image: 'https://images.unsplash.com/photo-1585036156171-384164a8c675?q=80&w=1000&auto=format&fit=crop',
-    tags: ['Eid Festival', 'Islamic Architecture', 'Midnight Navy & Gold', 'Warm Greetings'],
-    results: 'Universal Client Appreciation & High Saves',
-    description: 'Regal midnight blue and gold crescent lantern graphic honoring Eid celebrations with intricate architectural symmetry and corporate warmth.'
+    categoryLabel: 'Business Promotion Post',
+    image: socialImg_interior_promo,
+    tags: ["Business Promotion", 'Instagram & Facebook', 'Custom Design'],
+    results: 'More Enquiries • Higher Reach',
+    description: "Dream Interiors Turnkey Delivery Promotion designed by SMD Nexa Solution for social media."
   },
   {
-    id: 'social-independenceday',
-    title: 'Independence Day - Digital India Innovation Salute',
-    client: 'SMD Nexa National Pride Series',
+    id: 'social-astro-offer',
+    title: "Energised Crystals 20% Off Promotion",
+    client: "Shop At Astro With Hrishi",
     category: 'social',
-    categoryLabel: 'Festival & Promotional Post',
-    image: 'https://images.unsplash.com/photo-1532375810709-75b1da00537c?q=80&w=1000&auto=format&fit=crop',
-    tags: ['National Holiday', 'Digital India', 'Tri-Color Palette', 'Tech Sovereignty'],
-    results: 'Patriotic Resonance with High Community Shares',
-    description: 'Salute to India’s digital startup innovation and tech sovereignty with harmonious saffron, white, and emerald green gradient accents.'
+    categoryLabel: 'Business Promotion Post',
+    image: socialImg_astro_offer,
+    tags: ["Business Promotion", 'Instagram & Facebook', 'Custom Design'],
+    results: 'More Enquiries • Higher Reach',
+    description: "Energised Crystals 20% Off Promotion designed by SMD Nexa Solution for social media."
   },
   {
-    id: 'social-casestudyproof',
-    title: 'Client ROI Proof - 4.6x Verified Commercial Surge Carousel',
-    client: 'Enterprise Growth Proof Series',
+    id: 'social-packaging',
+    title: "Custom Packaging Bulk Orders Promotion",
+    client: "Premium Pack Co",
     category: 'social',
-    categoryLabel: 'Festival & Promotional Post',
-    image: 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=1000&auto=format&fit=crop',
-    tags: ['Proof of Work', 'Data Infographic', 'Client Testimonial', 'LinkedIn Carousel'],
-    results: '4.6x ROI Proof • LinkedIn B2B Viral Spread',
-    description: 'Data-driven social carousel detailing verified revenue metrics, speed before/after scores, and client testimonials that validate SMD Nexa’s execution.'
+    categoryLabel: 'Business Promotion Post',
+    image: socialImg_packaging,
+    tags: ["Business Promotion", 'Instagram & Facebook', 'Custom Design'],
+    results: 'More Enquiries • Higher Reach',
+    description: "Custom Packaging Bulk Orders Promotion designed by SMD Nexa Solution for social media."
   },
   {
-    id: 'social-flashsale',
-    title: 'Flash 48-Hour Weekend Service Discount Promotion',
-    client: 'E-Commerce & Retail Flash Sale',
+    id: 'social-digital-marketing',
+    title: "Grow Your Business Online Promotion",
+    client: "DigiBasera",
     category: 'social',
-    categoryLabel: 'Festival & Promotional Post',
-    image: 'https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?q=80&w=1000&auto=format&fit=crop',
-    tags: ['Flash Offer', 'Countdown Urgency', 'Limited Spots', 'Conversion Spike'],
-    results: '+210% Surge in Weekend Website Sign-ups',
-    description: 'High-contrast neon promotion post designed with countdown badges to trigger immediate customer action and weekend checkout conversions.'
+    categoryLabel: 'Business Promotion Post',
+    image: socialImg_digital_marketing,
+    tags: ["Business Promotion", 'Instagram & Facebook', 'Custom Design'],
+    results: 'More Enquiries • Higher Reach',
+    description: "Grow Your Business Online Promotion designed by SMD Nexa Solution for social media."
+  },
+  {
+    id: 'social-website-offer',
+    title: "Website in 7 Days Launch Offer",
+    client: "SMD Nexa Solution",
+    category: 'social',
+    categoryLabel: 'Business Promotion Post',
+    image: socialImg_website_offer,
+    tags: ["Business Promotion", 'Instagram & Facebook', 'Custom Design'],
+    results: 'More Enquiries • Higher Reach',
+    description: "Website in 7 Days Launch Offer designed by SMD Nexa Solution for social media."
+  },
+  {
+    id: 'social-restaurant',
+    title: "Weekend Combo Offer Food Promotion",
+    client: "Restaurant Client",
+    category: 'social',
+    categoryLabel: 'Business Promotion Post',
+    image: socialImg_restaurant,
+    tags: ["Business Promotion", 'Instagram & Facebook', 'Custom Design'],
+    results: 'More Enquiries • Higher Reach',
+    description: "Weekend Combo Offer Food Promotion designed by SMD Nexa Solution for social media."
+  },
+  {
+    id: 'social-realestate',
+    title: "2 & 3 BHK Homes Booking Open Promotion",
+    client: "Real Estate Client",
+    category: 'social',
+    categoryLabel: 'Business Promotion Post',
+    image: socialImg_realestate,
+    tags: ["Business Promotion", 'Instagram & Facebook', 'Custom Design'],
+    results: 'More Enquiries • Higher Reach',
+    description: "2 & 3 BHK Homes Booking Open Promotion designed by SMD Nexa Solution for social media."
+  },
+  {
+    id: 'social-gym',
+    title: "New Year Gym Membership Offer",
+    client: "Fitness Client",
+    category: 'social',
+    categoryLabel: 'Business Promotion Post',
+    image: socialImg_gym,
+    tags: ["Business Promotion", 'Instagram & Facebook', 'Custom Design'],
+    results: 'More Enquiries • Higher Reach',
+    description: "New Year Gym Membership Offer designed by SMD Nexa Solution for social media."
+  },
+  {
+    id: 'video-diwali',
+    title: "Diwali Festival Video for Business",
+    client: 'Festival Video Series',
+    category: 'video',
+    categoryLabel: 'AI Festival Video',
+    mediaType: 'video',
+    image: socialImg_diwali,
+    videoUrl: videoDiwali.url,
+    tags: ['AI Video', 'Festival Reel', 'Instagram Reels'],
+    results: 'Reel-Ready • Animated Greeting',
+    description: "Diwali Festival Video for Business \u2014 animated AI reel for Instagram and WhatsApp status."
+  },
+  {
+    id: 'video-holi',
+    title: "Holi Festival Video for Business",
+    client: 'Festival Video Series',
+    category: 'video',
+    categoryLabel: 'AI Festival Video',
+    mediaType: 'video',
+    image: socialImg_holi,
+    videoUrl: videoHoli.url,
+    tags: ['AI Video', 'Festival Reel', 'Instagram Reels'],
+    results: 'Reel-Ready • Animated Greeting',
+    description: "Holi Festival Video for Business \u2014 animated AI reel for Instagram and WhatsApp status."
   },
 
   // =========================================================================

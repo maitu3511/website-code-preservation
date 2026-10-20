@@ -57,14 +57,16 @@ interface DataContextType {
 
 const STORAGE_KEYS = {
   SERVICES: 'smd_nexa_services_v2',
-  PORTFOLIO: 'smd_nexa_portfolio_v3',
+  PORTFOLIO: 'smd_nexa_portfolio_v4',
   JOBS: 'smd_nexa_jobs_v2',
   TEAM: 'smd_nexa_team_v2',
   FOUNDER: 'smd_nexa_founder_v2',
   COFOUNDER: 'smd_nexa_cofounder_v2',
 };
 
-const DataContext = createContext<DataContextType | undefined>(undefined);
+// Keep one context instance across hot reloads so open previews don't lose the provider.
+const globalStore = globalThis as unknown as { __smdDataContext?: React.Context<DataContextType | undefined> };
+const DataContext = globalStore.__smdDataContext ?? (globalStore.__smdDataContext = createContext<DataContextType | undefined>(undefined));
 
 export const DataProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   // Services
