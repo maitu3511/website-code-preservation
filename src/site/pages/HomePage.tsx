@@ -1,5 +1,5 @@
 import React from 'react';
-import { Hero } from '../components/Hero';
+import { HomeTourHero } from '../components/HomeTourHero';
 import { FounderSpotlight } from '../components/FounderSpotlight';
 import { PartnerLogos } from '../components/PartnerLogos';
 import { Services } from '../components/Services';
@@ -27,7 +27,7 @@ export const HomePage: React.FC<HomePageProps> = ({
       <SEO {...PAGE_SEO.home} />
 
       {/* 1. Hero Section */}
-      <Hero onOpenProposal={() => onOpenProposal()} />
+      <HomeTourHero />
 
       {/* 2. Trusted-By / Partner Logos Marquee (Powering Visionary Brands & High-Growth Enterprises + Live Tracking Score) */}
       <PartnerLogos />

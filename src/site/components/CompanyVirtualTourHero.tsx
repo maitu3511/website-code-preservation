@@ -28,7 +28,7 @@ interface Scene {
   image: string;
 }
 
-const SCENES: Scene[] = [
+export const SCENES: Scene[] = [
   {
     id: 'campus-gate',
     name: 'Main Campus Entrance Gate & Guard Post',
@@ -250,35 +250,8 @@ export const CompanyVirtualTourHero: React.FC = () => {
         {/* Ultra-subtle cinematic vignette */}
         <div className="absolute inset-0 pointer-events-none bg-gradient-to-t from-black/65 via-transparent to-black/25" />
 
-        {/* Initial Scroll Hint (Disappears when scrolling) */}
-        <motion.div
-          style={{ opacity: hintOpacity }}
-          className="absolute bottom-20 left-1/2 -translate-x-1/2 pointer-events-none z-30 flex flex-col items-center gap-2"
-        >
-          <div className="px-4 py-1.5 rounded-full bg-black/65 backdrop-blur-md border border-white/20 text-white text-xs font-semibold tracking-wider shadow-2xl flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-            <span>Scroll down slowly to walk through all 16 areas of SMD Nexa Solution</span>
-          </div>
-          <ChevronDown className="w-5 h-5 text-white animate-bounce drop-shadow-lg" />
-        </motion.div>
-
-        {/* Minimal Bottom Control & Location HUD (Completely clean, zero top clutter) */}
-        <div className="absolute bottom-4 left-3 right-3 sm:left-6 sm:right-6 z-30 flex flex-col sm:flex-row items-center justify-between gap-2.5 pointer-events-auto">
-          {/* Left: Active Scene Name & Zone Indicator */}
-          <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-black/75 backdrop-blur-md border border-white/20 text-white text-xs shadow-2xl">
-            <MapPin className="w-3.5 h-3.5 text-cyan-400 shrink-0" />
-            <span className="font-bold text-white whitespace-nowrap">
-              {currentSceneIndex + 1} / {SCENES.length}
-            </span>
-            <span className="text-white/40">•</span>
-            <span className="font-semibold text-slate-200 truncate max-w-[200px] sm:max-w-[320px]">
-              {activeScene.name}
-            </span>
-            <span className="hidden md:inline text-white/40">•</span>
-            <span className="hidden md:inline text-cyan-300/90 text-[11px]">
-              {activeScene.location}
-            </span>
-          </div>
+        {/* Minimal Bottom Controls (text labels removed for a clean view) */}
+        <div className="absolute bottom-4 left-3 right-3 sm:left-6 sm:right-6 z-30 flex flex-col sm:flex-row items-center justify-end gap-2.5 pointer-events-auto">
 
           {/* Right: Step controls & Slow Auto-Tour Toggle */}
           <div className="flex items-center gap-1.5 bg-black/75 backdrop-blur-md p-1.5 rounded-full border border-white/20 shadow-2xl">
@@ -300,7 +273,7 @@ export const CompanyVirtualTourHero: React.FC = () => {
               ) : (
                 <>
                   <Play className="w-3 h-3 text-emerald-400" />
-                  <span className="text-[11px]">Slow Auto-Tour</span>
+                  <span className="text-[11px]">Auto Tour</span>
                 </>
               )}
             </button>
