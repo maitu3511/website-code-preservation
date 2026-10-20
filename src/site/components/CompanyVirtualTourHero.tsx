@@ -44,25 +44,25 @@ export const SCENES: Scene[] = [
     image: smdDoorsImg,
   },
   {
-    id: 'reception-atrium',
-    name: 'Double-Height Grand Atrium & Reception',
-    shortLabel: '3. Atrium Lobby',
-    location: 'Ground Floor • Reception Lobby',
-    image: smdLobbyImg,
-  },
-  {
     id: 'reception-wall',
     name: 'Italian Marble Desk & 3D Glowing Logo Wall',
-    shortLabel: '4. Logo Wall',
+    shortLabel: '3. Logo Wall',
     location: 'Reception Concierge • Welcome Desk',
     image: smdReceptionWallImg,
   },
   {
     id: 'mandir',
     name: 'SMD Spiritual Center & Sacred Mandir',
-    shortLabel: '5. Mandir',
+    shortLabel: '4. Mandir',
     location: 'Spiritual Center • Private Sanctuary',
     image: smdMandirImg,
+  },
+  {
+    id: 'engineering-bay',
+    name: 'Open Software Engineering Bay & Workstations',
+    shortLabel: '5. Dev Bay',
+    location: 'Tech Floor • Developer Pods',
+    image: smdDevBayImg,
   },
   {
     id: 'tech-corridor',
@@ -72,39 +72,39 @@ export const SCENES: Scene[] = [
     image: smdCorridorImg,
   },
   {
-    id: 'engineering-bay',
-    name: 'Open Software Engineering Bay & Workstations',
-    shortLabel: '7. Dev Bay',
-    location: 'Tech Floor • Developer Pods',
-    image: smdDevBayImg,
-  },
-  {
     id: 'founder-suite',
     name: 'Founder & Managing Director Penthouse Suite',
-    shortLabel: '8. Founder Suite',
+    shortLabel: '7. Founder Suite',
     location: 'Executive Penthouse • Founder Suite',
     image: smdFounderSuiteImg,
   },
   {
     id: 'hr-suite',
     name: 'HR & People Operations Glass Cabin',
-    shortLabel: '9. HR Suite',
+    shortLabel: '8. HR Suite',
     location: 'Executive Wing • Private Office',
     image: smdHrCabinImg,
   },
   {
     id: 'boardroom',
     name: 'Client Presentation Boardroom Suite',
-    shortLabel: '10. Boardroom',
+    shortLabel: '9. Boardroom',
     location: 'Conference Floor • Boardroom',
     image: smdBoardroomImg,
   },
   {
     id: 'ai-command-hub',
     name: 'Central AI Command Center & Deep Tech Core',
-    shortLabel: '11. AI Command Hub',
+    shortLabel: '10. AI Command Hub',
     location: 'Central AI Operations • Command Core',
     image: smdAiHubImg,
+  },
+  {
+    id: 'reception-atrium',
+    name: 'Double-Height Grand Atrium & Reception',
+    shortLabel: '11. Atrium Lobby',
+    location: 'Ground Floor • Reception Lobby',
+    image: smdLobbyImg,
   },
   {
     id: 'vr-robotics',
@@ -249,74 +249,6 @@ export const CompanyVirtualTourHero: React.FC = () => {
 
         {/* Ultra-subtle cinematic vignette */}
         <div className="absolute inset-0 pointer-events-none bg-gradient-to-t from-black/65 via-transparent to-black/25" />
-
-        {/* Minimal Bottom Controls (text labels removed for a clean view) */}
-        <div className="absolute bottom-4 left-3 right-3 sm:left-6 sm:right-6 z-30 flex flex-col sm:flex-row items-center justify-end gap-2.5 pointer-events-auto">
-
-          {/* Right: Step controls & Slow Auto-Tour Toggle */}
-          <div className="flex items-center gap-1.5 bg-black/75 backdrop-blur-md p-1.5 rounded-full border border-white/20 shadow-2xl">
-            {/* Auto-Play Toggle */}
-            <button
-              onClick={() => setIsAutoTouring(!isAutoTouring)}
-              className={`px-3 py-1 rounded-full text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5 ${
-                isAutoTouring
-                  ? 'bg-emerald-500 text-white shadow-md'
-                  : 'bg-white/10 hover:bg-white/20 text-white'
-              }`}
-              title={isAutoTouring ? 'Pause Slow Walkthrough' : 'Start Auto Walkthrough'}
-            >
-              {isAutoTouring ? (
-                <>
-                  <Pause className="w-3 h-3" />
-                  <span className="text-[11px]">Pause Tour</span>
-                </>
-              ) : (
-                <>
-                  <Play className="w-3 h-3 text-emerald-400" />
-                  <span className="text-[11px]">Auto Tour</span>
-                </>
-              )}
-            </button>
-
-            {/* Prev Scene Button */}
-            <button
-              onClick={handlePrevScene}
-              disabled={currentSceneIndex === 0}
-              className="w-7 h-7 rounded-full bg-white/10 hover:bg-white/25 disabled:opacity-30 disabled:pointer-events-none text-white flex items-center justify-center transition-all cursor-pointer"
-              aria-label="Previous scene"
-            >
-              <ChevronLeft className="w-4 h-4" />
-            </button>
-
-            {/* Next Scene Button */}
-            <button
-              onClick={handleNextScene}
-              disabled={currentSceneIndex === SCENES.length - 1}
-              className="w-7 h-7 rounded-full bg-white/10 hover:bg-white/25 disabled:opacity-30 disabled:pointer-events-none text-white flex items-center justify-center transition-all cursor-pointer"
-              aria-label="Next scene"
-            >
-              <ChevronRight className="w-4 h-4" />
-            </button>
-
-            {/* Quick jump pills dropdown / scrollable selector */}
-            <div className="hidden lg:flex items-center gap-1 ml-1 pl-2 border-l border-white/20 max-w-[420px] overflow-x-auto no-scrollbar">
-              {SCENES.map((sc, i) => (
-                <button
-                  key={sc.id}
-                  onClick={() => handleJumpToScene(i)}
-                  className={`w-6 h-6 rounded-full text-[10px] font-bold transition-all cursor-pointer flex items-center justify-center shrink-0 ${
-                    currentSceneIndex === i
-                      ? 'bg-cyan-400 text-black scale-110 shadow-md font-black'
-                      : 'bg-white/10 hover:bg-white/25 text-white/70 hover:text-white'
-                  }`}
-                  title={sc.name}
-                >
-                  {i + 1}
-                </button>
-              ))}
-            </div>
-          </div>
-        </div>
 
         {/* Bottom Walkthrough Progress Line */}
         <div className="absolute bottom-0 left-0 right-0 h-1 bg-white/15 z-30">
