@@ -1,0 +1,3 @@
+- [ ] Replace only the Portfolio office-tour hero with portfolio-related imagery and remove its long black scroll space.
+- [ ] Keep page title, selected navigation and scroll position synchronized when changing pages.
+- [ ] Verify navigation and Portfolio on desktop and narrow screens.
