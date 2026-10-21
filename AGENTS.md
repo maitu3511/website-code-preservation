@@ -8,3 +8,6 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- Keep the office scroll walkthrough exclusive to Home; Portfolio uses a normal-flow image cover to avoid inheriting the long tour track.
+- Synchronize the selected page title and top scroll position after hash-based page changes; hashes may also match section IDs and trigger native anchor scrolling.

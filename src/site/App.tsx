@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useLayoutEffect } from 'react';
 import { Navbar } from './components/Navbar';
 import { HomePage } from './pages/HomePage';
 import { AboutPage } from './pages/AboutPage';
@@ -22,6 +22,7 @@ import { Phone } from 'lucide-react';
 import { COMPANY_INFO } from './data';
 import { PageId } from './types';
 import { SEO } from './components/SEO';
+import { PAGE_SEO } from './seo/seoData';
 import { RisingParticlesCanvas } from './components/RisingParticlesCanvas';
 import { ThemeFramingManager } from './components/ThemeFramingManager';
 import { WelcomeScreen } from './components/WelcomeScreen';
@@ -71,6 +72,19 @@ export default function App() {
     return true;
   });
 
+  // Hash links can target section IDs (such as #portfolio). Reset only after
+  // the selected page commits, so native anchor scrolling cannot leave it mid-page.
+  useLayoutEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'instant' });
+    const pageSEO = PAGE_SEO[activePage];
+    if (pageSEO) document.title = pageSEO.title;
+    const frame = requestAnimationFrame(() => {
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      if (pageSEO) document.title = pageSEO.title;
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [activePage]);
+
   // Modern smooth top scroll progress indicator
   const { scrollYProgress } = useScroll();
   const scaleX = useSpring(scrollYProgress, {
@@ -91,6 +105,7 @@ export default function App() {
           hash = cleanPath;
         }
       }
+      if (!hash) hash = 'home';
 
       if (hash === 'careers') hash = 'career';
       if (hash === 'blogs' || hash === 'insights' || hash === 'articles') hash = 'blog';
@@ -147,7 +162,7 @@ export default function App() {
       setPricingDetailServiceId(null);
     }
     window.location.hash = page;
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: 'instant' });
   };
 
   const handleNavigateToService = (serviceId: string) => {
