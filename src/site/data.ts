@@ -1,5 +1,6 @@
 import { ServiceItem, PortfolioItem, TestimonialItem, FaqItem, StatItem, ProcessStep, PricingPlan, PricingAddon, JobOpening, TeamMember, FounderInfo, CoFounderInfo } from './types';
 import { SERVICE_RATE_CARD } from './data/rateCardData';
+import { BRANDING_PORTFOLIO_ITEMS } from './data/brandingPortfolio';
 import founderMaitriImg from './assets/images/founder_maitri_mehta_1788583226115.jpg';
 import socialImg_ganesh from './assets/portfolio/social-ganesh.jpg';
 import socialImg_diwali from './assets/portfolio/social-diwali.jpg';
@@ -609,134 +610,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     description: 'Futuristic digital platform and agency website engineered for Founder Firasat Ali. Built with modern UI micro-interactions, responsive design systems, and rapid cloud deployment.'
   },
 
-  // =========================================================================
-  // 2. LOGO DESIGN PROJECTS (4-5 Logos)
-  // =========================================================================
-  {
-    id: 'logo-occohomes',
-    title: 'Occo Homes - Luxury Geometric Monogram & Identity',
-    client: 'Occo Homes Real Estate',
-    category: 'branding',
-    categoryLabel: 'Logo & Brand Identity',
-    image: 'https://images.unsplash.com/photo-1626785774573-4b799315345d?q=80&w=1000&auto=format&fit=crop',
-    tags: ['Golden Ratio', 'Luxury Monogram', 'Minimalist Serif', 'Brand Guidelines'],
-    results: '100% Brand Recall • Architectural Elegance',
-    description: 'Prestige geometric monogram crafted with golden ratio symmetry and timeless typography, representing luxury high-rise developments and opulent living.'
-  },
-  {
-    id: 'logo-nexavibe',
-    title: 'NexaVibe Audio - Modern Acoustic Tech Emblem',
-    client: 'NexaVibe Sound Technologies',
-    category: 'branding',
-    categoryLabel: 'Logo & Brand Identity',
-    image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000&auto=format&fit=crop',
-    tags: ['Vector Waveform', 'Cyber Blue & Violet', 'Hardware Emblem', 'App Iconography'],
-    results: 'Awwwards Mobile Identity Nominee',
-    description: 'Dynamic neon vector soundwave symbol engineered for next-generation spatial audio technology and smart IoT consumer hardware.'
-  },
-  {
-    id: 'logo-verdant',
-    title: 'Verdant Organics - Botanical Eco Brandmark',
-    client: 'Verdant Herbal Essentials',
-    category: 'branding',
-    categoryLabel: 'Logo & Brand Identity',
-    image: 'https://images.unsplash.com/photo-1542744094-3a31f272c490?q=80&w=1000&auto=format&fit=crop',
-    tags: ['Eco Botanical', 'Earth Tones', 'Sustainable Packaging', 'Clean Vector'],
-    results: 'Featured in Sustainable Packaging Showcase',
-    description: 'Clean botanical minimalism crafted with organic geometry and nature-inspired typography, communicating pure sustainability and authenticity.'
-  },
-  {
-    id: 'logo-finpeak',
-    title: 'FinPeak Capital - Fiduciary Abstract Monolith Crest',
-    client: 'FinPeak Wealth Management',
-    category: 'branding',
-    categoryLabel: 'Logo & Brand Identity',
-    image: 'https://images.unsplash.com/photo-1557804506-669a67965ba0?q=80&w=1000&auto=format&fit=crop',
-    tags: ['Fiscal Trust', 'Geometric Ascent', 'Corporate Navy & Gold', 'Institutional Mark'],
-    results: '$40M+ AUM Institutional Trust Achieved',
-    description: 'High-authority geometric crest signifying fiscal security, upward portfolio ascent, and enterprise fiduciary stability for private equity clients.'
-  },
-  {
-    id: 'logo-auraluxe',
-    title: 'Aura Luxe - Haute Parfumerie & Salon Crest',
-    client: 'Aura Luxe International',
-    category: 'branding',
-    categoryLabel: 'Logo & Brand Identity',
-    image: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=1000&auto=format&fit=crop',
-    tags: ['Rose Gold Foil', 'French Typography', 'Luxury Cosmetic Seal', 'Monogram'],
-    results: 'Selected for National Luxury Retail Launch',
-    description: 'Sleek metallic typography and hand-tuned crest embodying clinical aesthetic precision, Parisian elegance, and high-end salon experience.'
-  },
-
-  // =========================================================================
-  // 3. VISITING CARDS (5-6 Visiting Cards)
-  // =========================================================================
-  {
-    id: 'card-occohomes',
-    title: 'Occo Homes - Gold Foil Letterpress Visiting Card',
-    client: 'Occo Homes Executive Suite',
-    category: 'visiting-card',
-    categoryLabel: 'Visiting Card Design',
-    image: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=1000&auto=format&fit=crop',
-    tags: ['600 GSM Cotton Paper', 'Matte Gold Foil', 'Debossed Monogram', 'Gilded Edges'],
-    results: 'Supreme Tactile Finish • Executive Impact',
-    description: 'Ultra-luxurious dual-sided executive visiting card printed on 600 GSM pure cotton stock with deep letterpress debossing, matte gold foil stamping, and gold gilded bevel edges.'
-  },
-  {
-    id: 'card-studioform',
-    title: 'Studio Form - Obsidian Matte Minimalist Architectural Card',
-    client: 'Studio Form Architecture',
-    category: 'visiting-card',
-    categoryLabel: 'Visiting Card Design',
-    image: 'https://images.unsplash.com/photo-1544717305-2782549b5136?q=80&w=1000&auto=format&fit=crop',
-    tags: ['450 GSM Black Stock', 'Spot UV Varnish', 'Swiss Typography', 'Ultra Clean'],
-    results: 'Distinctive Monochromatic Presence',
-    description: 'Striking monochromatic business card emphasizing spacious negative space, Swiss grid typography, and raised clear spot UV over pitch black velvety texture.'
-  },
-  {
-    id: 'card-pankajpatel',
-    title: 'Pankaj Patel Tax - Executive Corporate Card with Dynamic QR',
-    client: 'Pankaj Patel Tax Consultant',
-    category: 'visiting-card',
-    categoryLabel: 'Visiting Card Design',
-    image: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1000&auto=format&fit=crop',
-    tags: ['Digital QR vCard', 'Royal Navy & Gold', 'Soft-Touch Matte', 'Fiduciary Print'],
-    results: '1-Tap Smartphone Contact Saving',
-    description: 'Distinguished tax and corporate advisory card integrating custom high-density QR code for instant smartphone address book synchronization and crisp corporate layout.'
-  },
-  {
-    id: 'card-vividvisuals',
-    title: 'Vivid Visuals - Duplex Laminated Electric Foil Card',
-    client: 'Vivid Visuals Creative Studio',
-    category: 'visiting-card',
-    categoryLabel: 'Visiting Card Design',
-    image: 'https://images.unsplash.com/photo-1600132806370-bf17e65e942f?q=80&w=1000&auto=format&fit=crop',
-    tags: ['Duplex Paper', 'Holographic Foil', 'Color Core Edge', 'Creative Flare'],
-    results: 'Instant Attention at Networking Events',
-    description: 'Bold dual-ply laminated creative business card featuring electric cyan core cardstock and iridescent holographic typography that refracts ambient light.'
-  },
-  {
-    id: 'card-artisanwood',
-    title: 'Pure Artisan - Botanical Kraft Letterpress Card',
-    client: 'Pure Artisan Woodworks',
-    category: 'visiting-card',
-    categoryLabel: 'Visiting Card Design',
-    image: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1000&auto=format&fit=crop',
-    tags: ['Recycled Kraft 500 GSM', 'Soy Inks', 'Deep Impression', 'Handcrafted'],
-    results: '100% Eco-Friendly & Sustainable Finish',
-    description: 'Handcrafted card printed on 100% recycled textured kraft stock utilizing non-toxic botanical soy inks and deep vintage platen press relief printing.'
-  },
-  {
-    id: 'card-cybernexa',
-    title: 'CyberNexa - Smart NFC Embedded Frosted Card',
-    client: 'CyberNexa Tech Labs',
-    category: 'visiting-card',
-    categoryLabel: 'Visiting Card Design',
-    image: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=1000&auto=format&fit=crop',
-    tags: ['NFC Smart Chip', 'Frosted Polymer', 'Instant Web Link', 'Contactless'],
-    results: '3,000+ Taps Transferred Seamlessly',
-    description: 'Futuristic translucent frosted polymer business card embedded with rewritable NFC chip, letting clients tap any phone to instantly open websites and verified portfolios.'
-  },
+  // Logo and visiting-card concept galleries: 12 distinct designs each.
+  ...BRANDING_PORTFOLIO_ITEMS,
 
   // =========================================================================
   // 4. BROCHURES & CATALOGS (3-4 Brochures)
