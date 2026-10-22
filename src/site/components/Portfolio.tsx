@@ -127,7 +127,7 @@ export const Portfolio: React.FC<PortfolioProps> = ({ onSelectProjectForQuote })
                   className="portfolio-sample-card portfolio-card group relative rounded-3xl overflow-hidden bg-white cursor-pointer flex flex-col hover:-translate-y-1.5 transition-transform duration-300"
                 >
                 {/* Image Container with Hover-Zoom Effect */}
-                <div data-theme-frame="true" className="relative aspect-[16/10] overflow-hidden bg-slate-100">
+                <div data-theme-frame="true" className={`relative overflow-hidden bg-slate-100 ${item.category === 'branding' || item.category === 'visiting-card' ? 'aspect-square' : 'aspect-[16/10]'}`}>
                   <img
                     src={item.image}
                     alt={item.title}
@@ -245,7 +245,7 @@ export const Portfolio: React.FC<PortfolioProps> = ({ onSelectProjectForQuote })
                 <X className="w-5 h-5" />
               </button>
 
-              <div className="relative aspect-video w-full overflow-hidden bg-slate-900">
+              <div className={`relative w-full overflow-hidden bg-slate-900 ${activeModalItem.category === 'branding' || activeModalItem.category === 'visiting-card' ? 'aspect-square' : 'aspect-video'}`}>
                 {activeModalItem.videoUrl ? (
                   <div className="w-full h-full relative">
                     {/\.(mp4|webm|mov)(\?|$)/i.test(activeModalItem.videoUrl) ? (

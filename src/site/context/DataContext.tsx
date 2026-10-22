@@ -1,4 +1,5 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
+import { replaceBrandingGallery } from '../data/brandingPortfolio';
 import {
   ServiceItem,
   PortfolioItem,
@@ -57,7 +58,7 @@ interface DataContextType {
 
 const STORAGE_KEYS = {
   SERVICES: 'smd_nexa_services_v2',
-  PORTFOLIO: 'smd_nexa_portfolio_v4',
+  PORTFOLIO: 'smd_nexa_portfolio_v5',
   JOBS: 'smd_nexa_jobs_v2',
   TEAM: 'smd_nexa_team_v2',
   FOUNDER: 'smd_nexa_founder_v2',
@@ -85,6 +86,8 @@ export const DataProvider: React.FC<{ children: React.ReactNode }> = ({ children
     try {
       const saved = localStorage.getItem(STORAGE_KEYS.PORTFOLIO);
       if (saved) return JSON.parse(saved);
+      const previous = localStorage.getItem('smd_nexa_portfolio_v4');
+      if (previous) return replaceBrandingGallery(JSON.parse(previous));
     } catch (e) {
       console.error('Failed to load portfolio from localStorage', e);
     }
