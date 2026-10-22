@@ -18,9 +18,13 @@ describe('Requested portfolio replacements', () => {
   });
 
   it('replaces both saved categories while preserving other saved content', () => {
-    const website = { ...PORTFOLIO_ITEMS[0], id: 'saved-web', title: 'Saved website edit', category: 'web' };
-    const oldLogo = { ...BRANDING_PORTFOLIO_ITEMS[0], id: 'logo-occohomes' };
-    const oldCard = { ...BRANDING_PORTFOLIO_ITEMS[12], id: 'card-occohomes' };
+    const initialWeb = PORTFOLIO_ITEMS.find((item) => item.category === 'web');
+    const initialLogo = BRANDING_PORTFOLIO_ITEMS.find((item) => item.category === 'branding');
+    const initialCard = BRANDING_PORTFOLIO_ITEMS.find((item) => item.category === 'visiting-card');
+    if (!initialWeb || !initialLogo || !initialCard) throw new Error('Missing required portfolio fixtures');
+    const website = { ...initialWeb, id: 'saved-web', title: 'Saved website edit' };
+    const oldLogo = { ...initialLogo, id: 'logo-occohomes' };
+    const oldCard = { ...initialCard, id: 'card-occohomes' };
     const migrated = replaceBrandingGallery([website, oldLogo, oldCard]);
     expect(migrated).toHaveLength(25);
     expect(migrated[0]).toEqual(website);
