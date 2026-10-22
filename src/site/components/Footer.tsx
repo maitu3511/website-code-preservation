@@ -280,15 +280,6 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                   <span>Areas We Serve (Global & Pan-India)</span>
                 </button>
               </li>
-              <li>
-                <button
-                  onClick={() => handleLinkClick('sitemap')}
-                  className="group flex items-center gap-2.5 hover:text-[#6D28D9] transition-colors cursor-pointer text-left w-full"
-                >
-                  <Compass className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#6D28D9] transition-colors shrink-0" />
-                  <span>Website Sitemap & Directory</span>
-                </button>
-              </li>
             </ul>
           </div>
 
@@ -519,13 +510,6 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               className="hover:text-[#6D28D9] transition-colors cursor-pointer font-medium"
             >
               Terms & Conditions
-            </button>
-            <span className="text-slate-300">|</span>
-            <button
-              onClick={() => handleLinkClick('sitemap')}
-              className="hover:text-[#6D28D9] transition-colors cursor-pointer font-medium"
-            >
-              HTML Sitemap
             </button>
           </div>
 
