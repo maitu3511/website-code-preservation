@@ -28,8 +28,7 @@ import {
   Phone,
   Mail,
   ArrowUp,
-  ShieldCheck,
-  Compass
+  ShieldCheck
 } from 'lucide-react';
 
 interface FooterProps {
