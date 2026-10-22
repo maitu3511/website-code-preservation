@@ -11,3 +11,4 @@
 
 - Keep the office scroll walkthrough exclusive to Home; Portfolio uses a normal-flow image cover to avoid inheriting the long tour track.
 - Synchronize the selected page title and top scroll position after hash-based page changes; hashes may also match section IDs and trigger native anchor scrolling.
+- Keep the logo and visiting-card concept galleries in a dedicated data module; migrate only those categories from older saved portfolios so unrelated edits remain intact.

@@ -9,8 +9,6 @@ const SiteApp = lazy(() => siteModules["/src/site/SiteRoot.tsx"]!());
 const TITLE = "SMD Nexa Solution | Web Development, Performance Marketing & SEO Agency";
 const DESC =
   "Modern digital marketing and web solutions agency offering web design & development, SEO, digital marketing, branding, and high-velocity business growth.";
-const IMG =
-  "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&h=630&q=80";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -20,9 +18,7 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESC },
       { property: "og:type", content: "website" },
-      { property: "og:image", content: IMG },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:image", content: IMG },
     ],
   }),
   component: Index,
