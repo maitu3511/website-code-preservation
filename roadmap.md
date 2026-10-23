@@ -7,3 +7,5 @@
 - [x] Verify welcome entry and logo rendering at desktop and small screen sizes.
 - [x] Put the transparent official logo inside the round badge of the enquiry form.
 - [x] Verify the enquiry form badge renders the logo with no page errors.
+- [ ] Add Advay Engineers with its real homepage image, preserving saved samples.
+- [ ] Remove All Projects and verify samples display only by category.
