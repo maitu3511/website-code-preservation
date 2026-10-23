@@ -3,3 +3,5 @@
 - [x] Verify navigation and Portfolio on desktop and narrow screens.
 - [x] Replace old Logo Design and Visiting Card samples with 12 new images each, preserving other categories.
 - [x] Verify both filters, image details, and saved-portfolio migration.
+- [x] Apply the supplied transparent logo and refine the welcome screen without changing other page designs.
+- [x] Verify welcome entry and logo rendering at desktop and small screen sizes.

@@ -1,4 +1,5 @@
 import React from 'react';
+import officialLogo from '../assets/images/smd-logo-transparent.png';
 
 interface SmdLogoProps {
   className?: string;
@@ -13,13 +14,13 @@ export const SmdLogo: React.FC<SmdLogoProps> = ({
   size = 'md',
   showText = true,
   theme = 'light',
-  tagline = 'Transforming Ideas Into Digital Reality',
+  tagline = '',
 }) => {
   const logoHeights = {
-    sm: 'h-8 sm:h-9',
-    md: 'h-10 sm:h-11',
-    lg: 'h-13 sm:h-14',
-    xl: 'h-16 sm:h-20',
+    sm: 'h-14 w-[100px]',
+    md: 'h-16 w-[120px]',
+    lg: 'h-[100px] w-[150px]',
+    xl: 'h-[174px] w-[260px]',
   };
 
   const taglineSizes = {
@@ -32,20 +33,19 @@ export const SmdLogo: React.FC<SmdLogoProps> = ({
   return (
     <div className={`inline-flex items-center gap-2.5 sm:gap-3 select-none ${className}`}>
       {/* High-Resolution Official Brand Logo Emblem Asset */}
-      <div className={`relative ${logoHeights[size]} aspect-square shrink-0 flex items-center justify-center group`}>
+      <div className={`relative ${logoHeights[size]} shrink-0 flex items-center justify-center group`}>
         {/* Soft Ambient Radial Backlight Glow matching logo gradient */}
-        <div className="absolute inset-0 rounded-full bg-gradient-to-tr from-[#00D2FF]/30 via-[#0052FF]/25 to-[#D900FF]/30 opacity-60 blur-md group-hover:opacity-95 group-hover:scale-110 transition-all duration-300 pointer-events-none" />
 
         <img
-          src="/logo.png"
+          src={officialLogo}
           alt="SMD Nexa Solution Official Logo"
-          className="relative h-full w-auto object-contain drop-shadow-[0_2px_8px_rgba(0,82,255,0.25)] group-hover:scale-105 transition-transform duration-300"
+          className="relative h-full w-full object-contain"
           loading="eager"
           decoding="async"
         />
       </div>
 
-      {showText && (
+      {showText && tagline && (
         <div className="flex flex-col justify-center leading-none">
           {/* Main Brand Typography in Orbitron to match Logo Artwork */}
           <div className="flex items-baseline gap-1 sm:gap-1.5 whitespace-nowrap">
