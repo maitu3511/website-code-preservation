@@ -5,3 +5,5 @@
 - [x] Verify both filters, image details, and saved-portfolio migration.
 - [x] Apply the supplied transparent logo and refine the welcome screen without changing other page designs.
 - [x] Verify welcome entry and logo rendering at desktop and small screen sizes.
+- [x] Put the transparent official logo inside the round badge of the enquiry form.
+- [x] Verify the enquiry form badge renders the logo with no page errors.
