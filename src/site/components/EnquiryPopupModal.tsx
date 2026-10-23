@@ -12,6 +12,7 @@ import {
   Mail,
   RotateCw
 } from 'lucide-react';
+import officialLogo from '../assets/images/smd-logo-transparent.png';
 import { COMPANY_INFO } from '../data';
 import { WhatsAppIcon } from './WhatsAppIcon';
 import { sanitizeInput, isValidEmail, isValidPhone } from '../utils/security';
@@ -223,36 +224,16 @@ export const EnquiryPopupModal: React.FC<EnquiryPopupModalProps> = ({
                 {/* Left Column: Brand, 3D Target Illustration & 3 Value Pillars */}
                 <div className="md:col-span-5 bg-gradient-to-br from-[#FAF5FF] via-[#F3E8FF]/60 to-[#EDE9FE] p-6 sm:p-8 flex flex-col justify-between border-b md:border-b-0 md:border-r border-purple-100">
                   <div>
-                    {/* 3D Target Graphic with Purple Bullseye & Growth Bars */}
-                    <div className="w-24 h-24 sm:w-28 sm:h-28 mx-auto md:mx-0 mb-4 relative flex items-center justify-center">
-                      <svg
-                        viewBox="0 0 120 120"
-                        className="w-full h-full drop-shadow-md"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        {/* 3D Bar Chart Elements */}
-                        <rect x="74" y="62" width="10" height="28" rx="2" fill="#C084FC" />
-                        <rect x="88" y="48" width="10" height="42" rx="2" fill="#A855F7" />
-                        <rect x="102" y="32" width="10" height="58" rx="2" fill="#9333EA" />
-
-                        {/* Isometric Target Stand & Rings */}
-                        <ellipse cx="48" cy="62" rx="42" ry="42" fill="#7E22CE" />
-                        <ellipse cx="48" cy="62" rx="33" ry="33" fill="#FFFFFF" />
-                        <ellipse cx="48" cy="62" rx="24" ry="24" fill="#9333EA" />
-                        <ellipse cx="48" cy="62" rx="15" ry="15" fill="#FFFFFF" />
-                        <ellipse cx="48" cy="62" rx="7" ry="7" fill="#6B21A8" />
-
-                        {/* Bullseye Arrow Piercing Center */}
-                        <path
-                          d="M18 92L48 62"
-                          stroke="#581C87"
-                          strokeWidth="3.5"
-                          strokeLinecap="round"
-                        />
-                        <polygon points="12,98 22,96 16,90" fill="#7E22CE" />
-                        <polygon points="10,94 14,86 18,90" fill="#C084FC" />
-                      </svg>
+                    {/* Official Transparent Brand Logo inside round badge */}
+                    <div className="w-28 h-28 sm:w-32 sm:h-32 mx-auto md:mx-0 mb-4 relative flex items-center justify-center">
+                      <div className="absolute inset-0 rounded-full bg-white/75 border border-purple-200/70 shadow-sm" />
+                      <img
+                        src={officialLogo}
+                        alt="SMD Nexa Solution Official Logo"
+                        className="relative w-[88%] h-[88%] object-contain"
+                        loading="eager"
+                        decoding="async"
+                      />
                     </div>
 
                     <h3 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight leading-tight">
