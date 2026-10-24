@@ -4,6 +4,7 @@ import { PortfolioItem } from '../types';
 import { ExternalLink, Sparkles, X, CheckCircle2, TrendingUp, Globe, Play } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { SlideRightToLeftText } from './AnimatedHeadings';
+import { DEFAULT_PORTFOLIO_CATEGORY, PORTFOLIO_CATEGORIES, getPortfolioCategoryItems } from '../data/portfolioCategories';
 
 interface PortfolioProps {
   onSelectProjectForQuote: (projectTitle: string) => void;
@@ -11,30 +12,16 @@ interface PortfolioProps {
 
 export const Portfolio: React.FC<PortfolioProps> = ({ onSelectProjectForQuote }) => {
   const { portfolioItems } = useData();
-  const [activeFilter, setActiveFilter] = useState<string>('all');
+  const [activeFilter, setActiveFilter] = useState<string>(DEFAULT_PORTFOLIO_CATEGORY);
   const [activeModalItem, setActiveModalItem] = useState<PortfolioItem | null>(null);
 
-  const filters = [
-    { id: 'all', label: 'All Projects' },
-    { id: 'web', label: 'Client Websites' },
-    { id: 'branding', label: 'Logo Designs' },
-    { id: 'visiting-card', label: 'Visiting Cards' },
-    { id: 'brochure', label: 'Brochures' },
-    { id: 'banners', label: 'Banners' },
-    { id: 'social', label: 'Social Media Posts' },
-    { id: 'video', label: 'Videos' },
-    { id: 'seo', label: 'SEO & Growth' },
-    { id: 'marketing', label: 'PPC & Ad Campaigns' },
-  ];
+  const filters = PORTFOLIO_CATEGORIES;
 
   const getItemCount = (filterId: string) => {
-    if (filterId === 'all') return portfolioItems.length;
-    return portfolioItems.filter((item) => item.category === filterId).length;
+    return getPortfolioCategoryItems(portfolioItems, filterId).length;
   };
 
-  const filteredItems = activeFilter === 'all'
-    ? portfolioItems
-    : portfolioItems.filter((item) => item.category === activeFilter);
+  const filteredItems = getPortfolioCategoryItems(portfolioItems, activeFilter);
 
   return (
     <section id="portfolio" className="relative py-24 sm:py-32 bg-white text-[#111111] overflow-hidden">
