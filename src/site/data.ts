@@ -1,6 +1,7 @@
 import { ServiceItem, PortfolioItem, TestimonialItem, FaqItem, StatItem, ProcessStep, PricingPlan, PricingAddon, JobOpening, TeamMember, FounderInfo, CoFounderInfo } from './types';
 import { SERVICE_RATE_CARD } from './data/rateCardData';
 import { BRANDING_PORTFOLIO_ITEMS } from './data/brandingPortfolio';
+import { ADVAY_PORTFOLIO_ITEM } from './data/advayPortfolio';
 import founderMaitriImg from './assets/images/founder_maitri_mehta_1788583226115.jpg';
 import socialImg_ganesh from './assets/portfolio/social-ganesh.jpg';
 import socialImg_diwali from './assets/portfolio/social-diwali.jpg';
@@ -609,6 +610,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     results: '+410% Organic Reach • 100% Client Satisfaction',
     description: 'Futuristic digital platform and agency website engineered for Founder Firasat Ali. Built with modern UI micro-interactions, responsive design systems, and rapid cloud deployment.'
   },
+
+  ADVAY_PORTFOLIO_ITEM,
 
   // Logo and visiting-card concept galleries: 12 distinct designs each.
   ...BRANDING_PORTFOLIO_ITEMS,
