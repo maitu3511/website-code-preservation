@@ -2,6 +2,7 @@ import { ServiceItem, PortfolioItem, TestimonialItem, FaqItem, StatItem, Process
 import { SERVICE_RATE_CARD } from './data/rateCardData';
 import { BRANDING_PORTFOLIO_ITEMS } from './data/brandingPortfolio';
 import { ADVAY_PORTFOLIO_ITEM } from './data/advayPortfolio';
+import { replaceCreativePortfolio } from './data/creativePortfolio';
 import founderMaitriImg from './assets/images/founder_maitri_mehta_1788583226115.jpg';
 import socialImg_ganesh from './assets/portfolio/social-ganesh.jpg';
 import socialImg_diwali from './assets/portfolio/social-diwali.jpg';
@@ -534,7 +535,7 @@ export const PROCESS_STEPS: ProcessStep[] = [
   }
 ];
 
-export const PORTFOLIO_ITEMS: PortfolioItem[] = [
+export const PORTFOLIO_ITEMS: PortfolioItem[] = replaceCreativePortfolio([
   // =========================================================================
   // 1. LIVE CLIENT WEBSITES (Requested by User with Live URLs)
   // =========================================================================
@@ -1029,7 +1030,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     results: '+290% Organic Revenue YoY • 62% Non-Brand Traffic',
     description: 'Google Analytics 4 revenue report proving sustainable month-over-month growth in organic non-brand visitors directly converting into paid transactions.'
   }
-];
+]);
 
 export const TESTIMONIALS: TestimonialItem[] = [
   {

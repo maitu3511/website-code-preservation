@@ -9,3 +9,9 @@
 - [x] Verify the enquiry form badge renders the logo with no page errors.
 - [x] Add Advay Engineers with its real homepage image, preserving saved samples.
 - [x] Remove All Projects and verify samples display only by category.
+- [ ] Replace brochures and banners with six proper design samples each.
+- [ ] Complete eight remaining promotion/offer social posts.
+- [ ] Replace SEO and PPC galleries with six relevant chart/report samples each.
+- [ ] Replace old videos with ten business, product and festival reels in both styles (credit-dependent).
+- [ ] Replace remaining topic images outside Portfolio (credit-dependent).
+- [ ] Verify updated galleries and preserve unrelated saved edits.
