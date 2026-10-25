@@ -14,3 +14,4 @@
 - Keep the logo and visiting-card concept galleries in a dedicated data module; migrate only those categories from older saved portfolios so unrelated edits remain intact.
 - Use one shared transparent logo asset for site branding and the welcome screen; keep welcome-specific styling scoped so other pages retain their design.
 - Keep category filtering and one-time client additions in dedicated portfolio data modules; migrate older saved portfolios without overwriting unrelated edits or re-adding deleted samples on every load.
+- Keep replacement creative galleries in a dedicated data module and apply replacements only on a storage-version migration, preserving unrelated saved categories and later deletions.
